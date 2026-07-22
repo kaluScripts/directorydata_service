@@ -1,0 +1,69 @@
+$kind: http-example
+name: https://api.openweathermap.org/data/2.5/weather
+request:
+  url: https://api.openweathermap.org/data/2.5/weather?lat=43.8866&lon=-111.6777&appid=ebf07475233aabfb871df5a36859cfc0
+  method: GET
+  queryParams:
+    lat: "43.8866"
+    lon: "-111.6777"
+    appid: ebf07475233aabfb871df5a36859cfc0
+response:
+  statusCode: 200
+  statusText: OK
+  headers:
+    date: Wed, 22 Jul 2026 07:34:30 GMT
+    content-type: application/json; charset=utf-8
+    content-length: "510"
+    connection: keep-alive
+    x-cache-key: /data/2.5/weather?lat=43.89&lon=-111.68
+    access-control-allow-origin: "*"
+    access-control-allow-credentials: "true"
+    access-control-allow-methods: GET, POST
+  body:
+    type: json
+    content: |-
+      {
+        "coord": {
+          "lon": -111.6777,
+          "lat": 43.8866
+        },
+        "weather": [
+          {
+            "id": 804,
+            "main": "Clouds",
+            "description": "overcast clouds",
+            "icon": "04n"
+          }
+        ],
+        "base": "stations",
+        "main": {
+          "temp": 293.53,
+          "feels_like": 293.58,
+          "temp_min": 293.53,
+          "temp_max": 293.53,
+          "pressure": 1016,
+          "humidity": 75,
+          "sea_level": 1016,
+          "grnd_level": 848
+        },
+        "visibility": 10000,
+        "wind": {
+          "speed": 1.85,
+          "deg": 72,
+          "gust": 4.56
+        },
+        "clouds": {
+          "all": 100
+        },
+        "dt": 1784705650,
+        "sys": {
+          "country": "US",
+          "sunrise": 1784721881,
+          "sunset": 1784775678
+        },
+        "timezone": -21600,
+        "id": 5609169,
+        "name": "Sugar City",
+        "cod": 200
+      }
+order: 1784705881217

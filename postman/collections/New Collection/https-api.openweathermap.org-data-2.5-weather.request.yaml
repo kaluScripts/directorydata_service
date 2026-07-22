@@ -1,0 +1,11 @@
+$kind: http-request
+name: https://api.openweathermap.org/data/2.5/weather
+description: ""
+url: https://api.openweathermap.org/data/2.5/weather?lat=43.8866&lon=-111.6777&appid=ebf07475233aabfb871df5a36859cfc0
+method: GET
+queryParams:
+  lat: "43.8866"
+  lon: "-111.6777"
+  appid: ebf07475233aabfb871df5a36859cfc0
+examples: .resources/https-api.openweathermap.org-data-2.5-weather.resources/examples
+order: 1784705646857
